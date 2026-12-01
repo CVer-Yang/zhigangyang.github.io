@@ -1,316 +1,571 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zhigang Yang - Personal Homepage</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: "Times New Roman", Times, serif;
-            line-height: 1.6;
-            color: #000;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-            background-color: #fff;
-        }
-        
-        h1 {
-            font-size: 24px;
-            margin-bottom: 10px;
-            font-weight: bold;
-        }
-        
-        h2 {
-            font-size: 20px;
-            margin: 25px 0 10px 0;
-            font-weight: bold;
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 5px;
-        }
-        
-        h3 {
-            font-size: 17px;
-            margin: 15px 0 8px 0;
-            font-weight: bold;
-        }
-        
-        .contact-info {
-            margin-bottom: 20px;
-            font-size: 16px;
-        }
-        
-        .nav {
-            margin: 20px 0;
-            font-size: 16px;
-        }
-        
-        .nav a {
-            color: #0000EE;
-            text-decoration: none;
-            margin-right: 10px;
-        }
-        
-        .nav a:hover {
-            text-decoration: underline;
-        }
-        
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-bottom: 15px;
-        }
-        
-        table td {
-            padding: 5px 0;
-            vertical-align: top;
-        }
-        
-        table td:first-child {
-            width: 180px;
-            white-space: nowrap;
-        }
-        
-        .publication {
-            margin-bottom: 10px;
-            text-align: justify;
-        }
-        
-        .publication a {
-            color: #0000EE;
-            text-decoration: none;
-        }
-        
-        .publication a:hover {
-            text-decoration: underline;
-        }
-        
-        .section {
-            margin-bottom: 30px;
-        }
-        
-        ul {
-            list-style-type: disc;
-            margin-left: 20px;
-            margin-bottom: 15px;
-        }
-        
-        li {
-            margin-bottom: 5px;
-        }
-        
-        .project {
-            margin-bottom: 15px;
-        }
-        
-        .project-title {
-            font-weight: bold;
-            margin-bottom: 5px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zhigang Yang (杨志刚) — Ph.D. Candidate, Northwestern Polytechnical University</title>
+<meta name="description" content="Zhigang Yang is a Ph.D. candidate at Northwestern Polytechnical University working on remote sensing vision-language models, image segmentation, cross-modal retrieval and low-light image enhancement.">
+<meta name="author" content="Zhigang Yang">
+<meta name="theme-color" content="#0f172a">
+<link rel="canonical" href="https://cver-yang.github.io/zhigangyang.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Zhigang Yang (杨志刚) — Ph.D. Candidate, NPU">
+<meta property="og:description" content="Remote sensing vision-language models, segmentation, cross-modal retrieval, low-light enhancement.">
+<meta property="og:url" content="https://cver-yang.github.io/zhigangyang.github.io/">
+<meta property="og:image" content="assets/img/avatar.jpg">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d63'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3EZY%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Zhigang Yang",
+  "alternateName": "杨志刚",
+  "jobTitle": "Ph.D. Candidate",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Northwestern Polytechnical University",
+    "department": "School of Artificial Intelligence, Optics and Electronics (iOPEN)"
+  },
+  "email": "zgyang@mail.nwpu.edu.cn",
+  "url": "https://cver-yang.github.io/zhigangyang.github.io/",
+  "knowsAbout": ["Remote Sensing", "Vision-Language Models", "Image Segmentation", "Cross-Modal Retrieval", "Low-Light Image Enhancement"],
+  "sameAs": ["https://github.com/CVer-Yang"]
+}
+</script>
 </head>
 <body>
-    <!-- 个人基本信息 -->
-    <h1>Zhigang Yang 杨志刚</h1>
-    <p>Ph.D. Candidate</p>
-    <p>School of Artificial Intelligence, Optics and Electronics (iOPEN)</p>
-    <p>Northwestern Polytechnical University</p>
-    <p>127 West Youyi Road, Beilin District, Xi'an 710072, Shaanxi, P.R. China</p>
-    
-    <div class="contact-info">
-        <p>Tel: (86) 15735153622</p>
-        <p>Email: zgyang@mail.nwpu.edu.cn</p>
-        <p>Birth: December 1997 | Native Place: Linfen, Shanxi</p>
-        <p>Political Status: Probationary Member of the Communist Party of China</p>
-        <p>Research Direction: Remote Sensing Vision-Language Models</p>
-        <p>Job Intention: AI Algorithm Engineer</p>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">ZY</span>
+      <span class="brand-text">Zhigang Yang<span class="brand-sub">杨志刚</span></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Section navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#patents">Patents</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.3 5.3l1.9 1.9M16.8 16.8l1.9 1.9M18.7 5.3l-1.9 1.9M7.2 16.8l-1.9 1.9"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
-    
-    <!-- 导航栏 -->
-    <div class="nav">
-        <a href="#education">Education</a>
-        <a href="#achievements">Academic Achievements</a>
-        <a href="#experience">Practical Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-    </div>
-    
-    <!-- 教育背景 -->
-    <div id="education" class="section">
-        <h2>Education</h2>
-        <table>
-            <tr>
-                <td>• 09/2023-Present</td>
-                <td>Ph.D. Candidate, Computer Technology, School of Artificial Intelligence, Optics and Electronics (iOPEN), Northwestern Polytechnical University, China</td>
-            </tr>
-            <tr>
-                <td></td>
-                <td>National Scholarship, Research Innovation Special Scholarship, First-Class Academic Scholarship (twice), Excellent Graduate (University Level)</td>
-            </tr>
-            <tr>
-                <td>• 09/2020-06/2023</td>
-                <td>M.S., Data Science and Technology, College of Computer Science and Technology (Big Data), Taiyuan University of Technology, China</td>
-            </tr>
-            <tr>
-                <td></td>
-                <td>Shanxi Provincial Excellent Master's Thesis, First-Class Academic Scholarship (twice), University Excellent Master's Thesis</td>
-            </tr>
-        </table>
-    </div>
-    
-    <!-- 学术成果 -->
-    <div id="achievements" class="section">
-        <h2>Academic Achievements</h2>
-        <p>Published 16 papers, including 3 ESI Highly Cited Papers. 14 papers as first author. Google Scholar citations: 501. 5 published patents as student first author, 2 authorized patents. Constructed multiple datasets for remote sensing image referring segmentation, high-order question answering, traffic object segmentation, disaster temporal change detection, and road extraction. Research interests include vision-language models, image segmentation, cross-modal retrieval, and large model fine-tuning. Participated as a key technical member in the National Natural Science Foundation General Project and military longitudinal projects of XXX Nuclear Technology Research Institute and a Research Institute of the Rocket Force.</p>
-        
-        <h3>Selected Publications</h3>
-        
-        <div class="publication">
-            [1] Z. Yang, D. Zhou, Y. Yang, J. Zhang and Z. Chen*. 
-            <a href="https://doi.org/10.1109/LGRS.2022.3171973">TransRoadNet: A Novel Road Extraction Method for Remote Sensing Images via Combining High-Level Semantic Feature and Context</a>. 
-            IEEE Geoscience and Remote Sensing Letters (GRSL), vol. 19, pp. 1-5, 2022, Art no. 6509505. (SCI 2区)
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Ph.D. Candidate · Computer Science &amp; Technology</p>
+        <h1>Zhigang&nbsp;Yang <span class="cn">杨志刚</span></h1>
+        <p class="lede">
+          I work on <strong>vision-language models for remote sensing</strong> — teaching satellites to
+          describe, answer, segment and retrieve. My research spans image captioning, visual question
+          answering, referring segmentation, change detection and low-light enhancement.
+        </p>
+        <p class="affil">
+          School of Artificial Intelligence, Optics and Electronics (iOPEN)<br>
+          Northwestern Polytechnical University · Xi'an, China
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:zgyang@mail.nwpu.edu.cn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.6 8.4 6 8.4-6"/></svg>
+            Email me
+          </a>
+          <a class="btn" href="https://github.com/CVer-Yang" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-3 18.3c.5.1.6-.2.6-.5v-1.7c-2.6.6-3.1-1.2-3.1-1.2-.4-1-1-1.3-1-1.3-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.4-2.1-.2-4.3-1-4.3-4.6 0-1 .4-1.9 1-2.5-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.6 1a9 9 0 0 1 4.7 0c1.8-1.3 2.6-1 2.6-1 .5 1.3.2 2.3.1 2.6.6.6 1 1.5 1 2.5 0 3.6-2.2 4.4-4.3 4.6.3.3.6.9.6 1.8v2.6c0 .3.2.6.6.5A9.4 9.4 0 0 0 12 2.6Z"/></svg>
+            GitHub
+          </a>
+          <a class="btn" href="https://scholar.google.com/citations?hl=en&view_op=search_authors&mauthors=Zhigang+Yang+Northwestern+Polytechnical" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.8 9.2 12 15.4l10.2-6.2L12 3Z"/><path d="M5.4 12.4v4.2c0 1.7 3 3.1 6.6 3.1s6.6-1.4 6.6-3.1v-4.2"/></svg>
+            Google Scholar
+          </a>
         </div>
-        
-        <div class="publication">
-            [2] Z. Yang, D. Zhou, Y. Yang, J. Zhang and Z. Chen*. 
-            <a href="https://doi.org/10.1109/LGRS.2022.3228967">Road Extraction From Satellite Imagery by Road Context and Full-Stage Feature</a>. 
-            IEEE Geoscience and Remote Sensing Letters (GRSL), doi: 10.1109/LGRS.2022.3228967. (ESI Highly Cited Paper, SCI 2区)
-        </div>
-        
-        <div class="publication">
-            [3] Z. Yang, Q. Li*, Y. Yuan, and Q. Wang*. 
-            <a href="#">HCNet: Hierarchical Feature Aggregation and Cross-Modal Feature Alignment for Remote Sensing Image Captioning</a>. 
-            IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 62, Art no. 5624711, pp. 1-11, 2024. (ESI Highly Cited Paper, SCI 1区, CCF B)
-        </div>
-        
-        <div class="publication">
-            [4] Z. Yang, W. Zhang, Q. Li*, W. Ni, J. Wu, and Q. Wang*. 
-            <a href="#">C2Net: Road Extraction via Context Perception and Cross Spatial-Scale Feature Interaction</a>. 
-            IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 62, Art no. 5647011, pp. 1-11, 2024. (SCI 1区, CCF B)
-        </div>
-        
-        <div class="publication">
-            [5] Q. Wang, Z. Yang, W. Ni, J. Wu, and Q. Li*. 
-            <a href="#">Semantic-Spatial Collaborative Perception Network for Remote Sensing Image Captioning</a>. 
-            IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 62, Art no. 5649912, pp. 1-12, 2024. (SCI 1区, CCF B, Student First Author)
-        </div>
-        
-        <div class="publication">
-            [6] Q. Li, Z. Yang, J. Cheng, and Q. Wang*. 
-            <a href="#">Spatial-Frequency Feature Learning for Infrared Small Target Detection</a>. 
-            IEEE Transactions on Aerospace and Electronic Systems (T-AES), 2026. (SCI 2区, Co/Student First Author)
-        </div>
-        
-        <div class="publication">
-            [7] Z. Yang, H. Yao, Q. Li*, W. Ni, J. Wu, and Q. Wang*. 
-            <a href="#">Semantic-Spatial Feature Refinement Network for Road Extraction from Remote Sensing Images</a>. 
-            IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026. (SCI 1区, CCF B)
-        </div>
-        
-        <div class="publication">
-            [8] 杨志刚, 姚惠广, 田林茂, 倪维平, 吴俊政, 李强*, 王琦*. 
-            融合建筑语义信息的遥感图像道路提取方法. 
-            遥感学报, 2026. (EI Journal, Top Chinese Journal in Remote Sensing)
-        </div>
-        
-        <div class="publication">
-            [9] Z. Yang, H. Yao, L. Tian, S. Liu, W. Ni, J. Wu, Q. Li*, and Q. Wang*. 
-            <a href="#">Causal-Aware Feature Refinement with Dual Encoders for Remote Sensing Visual Question Answering</a>. 
-            IEEE Transactions on Multimedia (T-MM), 2026. (SCI 1区, CCF A)
-        </div>
-        
-        <div class="publication">
-            [10] Z. Yang, H. Yao, L. Tian, Q. Li*, and Q. Wang*. 
-            <a href="#">A Large-Scale Dataset and a New Method for Remote Sensing Traffic Object Segmentation</a>. 
-            Pattern Recognition (PR), 2026. (SCI 1区, Major Revision)
-        </div>
-        
-        <div class="publication">
-            [11] Z. Yang, H. Yao, L. Tian, X. Zhao, Q. Li*, and Q. Wang*. 
-            <a href="#">Intra- and Cross-Scale Feature Interaction Network for Referring Remote Sensing Image Segmentation</a>. 
-            IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026. (SCI 1区, CCF B, Mini Revision)
-        </div>
-        
-        <div class="publication">
-            [12] Z. Yang, H. Yao, J. Wu, L. Tian, W. Ni, Q. Li, and Q. Wang*. 
-            <a href="#">Spatial-Semantic Alignment and Change-aware Network for Remote Sensing Image Change Captioning</a>. 
-            IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026. (SCI 1区, CCF B)
-        </div>
-        
-        <div class="publication">
-            [13] Z. Yang, Massimo Tistarelli, Q. Li*, and Q. Wang*. 
-            <a href="#">Physics-Guided and Frequency-Aware Dual-Stream Optimization for Low Light Image Enhancement</a>. 
-            IEEE Transactions on Multimedia (T-MM), 2026. (SCI 1区, CCF A, Under Review)
-        </div>
-        
-        <div class="publication">
-            [14] Z. Yang, S. Liu, Q. Li*, and Q. Wang*. 
-            <a href="#">DisasterRS-LLM: A Remote Sensing Large Model and Large-Scale Dataset for Disaster Change Perception</a>. 
-            in proc. ACM Multimedia (ACM MM), 2026. (CCF A, Under Review)
-        </div>
-    </div>
-    
-    <!-- 实践经历 -->
-    <div id="experience" class="section">
-        <h2>Practical Experience</h2>
-        <table>
-            <tr>
-                <td>• 01/2024-12/2025</td>
-                <td>AI Engineer, Remote Sensing Department, XX Nuclear Technology Research Institute, China</td>
-            </tr>
-            <tr>
-                <td>• 06/2021-01/2023</td>
-                <td>AI Engineer, Terminal Department, Shanxi Transportation Research Institute, China</td>
-            </tr>
-        </table>
-    </div>
-    
-    <!-- 项目经历 -->
-    <div id="projects" class="section">
-        <h2>Projects</h2>
-        
-        <div class="project">
-            <div class="project-title">Multimodal Vision-Language Model for Image Captioning</div>
-            <p><strong>Project Introduction:</strong> Focused on cross-modal understanding and text description of remote sensing satellite images, combined with vision-language large model technology to solve the challenges of complex scenes, dense targets, and strong professional semantics in remote sensing images, achieving high-precision and professional automatic text generation for satellite images.</p>
-            <p><strong>Core Work and Technical Highlights:</strong> Organized and annotated remote sensing image-text paired datasets, completed data cleaning, deduplication and semantic annotation of high-resolution satellite images to fill the gap in domain-specific datasets; Fine-tuned model architectures based on mainstream vision-language models such as BLIP-2, Qwen, and InterVL to adapt to the spatial features of remote sensing images and ground object characteristics; Optimized visual feature extraction and text generation modules to solve the problems of target missing detection and professional semantic description deviation of general models in remote sensing scenarios, realizing structured and professional natural language description output for single satellite images.</p>
-        </div>
-        
-        <div class="project">
-            <div class="project-title">Road Map Platform Based on Spaceborne Platform</div>
-            <p><strong>Project Introduction:</strong> Relying on the precise segmentation capability of SAM model and the image semantic understanding advantage of Qwen large model, carried out road mask extraction, road intersection recognition and road connectivity optimization in large-size remote sensing images, which is a landing application research of deep integration of large models and remote sensing technology in national land surveying, transportation planning, emergency disaster relief and other fields.</p>
-            <p><strong>Core Work and Technical Highlights:</strong> Carried out precise road mask extraction based on SAM3 model, accurately segmented road areas and eliminated pseudo-road interference, while automatically identifying road intersections and completing intersection coordinate positioning and screening; Used the semantic understanding capability of Qwen large model to logically judge the extracted road masks and intersections, identify road breakpoints and adjacent roads that need to be connected, repair road breakpoints and optimize road connectivity to achieve complete construction of road networks; Built an efficient inference process that supports batch processing of large images and real-time extraction, outputs standardized road vector results, and provides support for transportation network update and emergency channel judgment.</p>
-        </div>
-        
-        <div class="project">
-            <div class="project-title">Image Quality Enhancement in Low-Light Scenarios</div>
-            <p><strong>Project Introduction:</strong> Aimed at the problems of poor imaging quality, detail loss and serious noise interference in low-light and low-illumination scenarios, carried out research on low-light image generation and enhancement algorithms to improve the visual quality and availability of images under low-light conditions, and provide technical support for visual monitoring and image interpretation in low-light environments.</p>
-            <p><strong>Core Work and Technical Highlights:</strong> Collected low-light-clear image paired data, completed dataset normalization, noise simulation and augmentation to construct a dataset suitable for training; Designed low-light image enhancement networks based on convolutional neural networks and diffusion models, taking into account brightness improvement, detail restoration and noise suppression; Debugged model hyperparameters to solve the problems of overexposure, color distortion and edge blur after low-light image enhancement; The optimized algorithm is compatible with both low-light scenes and blurred images, and the processed images can be directly used for subsequent target detection and semantic interpretation tasks.</p>
-        </div>
-    </div>
-    
-    <!-- 技能特长 -->
-    <div id="skills" class="section">
-        <h2>Skills and Self-Evaluation</h2>
-        
-        <ul>
-            <li><strong>Computer Vision and Multimodal Tasks:</strong> Proficient in visual semantic generation, image classification, object detection, semantic segmentation, image enhancement and cross-modal vision-language alignment tasks. Deeply engaged in the subdivision field of remote sensing image processing, with full-process practical experience from data preprocessing to model deployment, and can independently complete algorithm implementation for conventional CV tasks and remote sensing special tasks.</li>
-            
-            <li><strong>Programming and Framework Tools:</strong> Proficient in Python programming language, can use Java to complete basic business development, good at implementing computer vision algorithms and processing scientific research data with code; Skilled in using PyTorch deep learning framework, can quickly reproduce cutting-edge algorithms, build custom networks and debug model code; Proficient in using OpenCV, PIL and other CV tool libraries for image preprocessing, feature extraction and result visualization.</li>
-            
-            <li><strong>Deep Learning and Algorithm Foundation:</strong> Systematically mastered core deep learning algorithms such as CNN, Transformer, GNN and multimodal vision-language models, understood model principles and network architecture design logic, had the ability of model fine-tuning, hyperparameter optimization, experimental design and performance tuning, could track and reproduce cutting-edge algorithms in top conferences and journals in the CV field, and adapt to special scientific research task requirements.</li>
-            
-            <li><strong>System and Scientific Research Environment Operation:</strong> Proficient in using Linux operating system, can independently complete environment configuration, code deployment, model training and task scheduling on Linux servers, adapting to both scientific research and engineering development environments; Mastered Git code version control tool to standardize project code management for team collaboration and version iteration.</li>
-            
-            <li><strong>Scientific Research and Document Ability:</strong> Able to read English literature proficiently, have fluent English literature reading, intensive reading and core viewpoint extraction ability, can quickly track cutting-edge research results in the field and implement them; Have excellent document compilation, academic drawing and experimental data organization ability, led the writing of 1 National Natural Science Foundation General Project application (approved), and participated in the writing of 2 key joint projects as a core member, with complete experience in scientific research material writing and project application.</li>
-            
-            <li><strong>Data Processing and Dataset Construction:</strong> Proficient in completing scientific research data cleaning, annotation, augmentation and normalization processing, have the ability to construct, quality check and standardize domain-specific datasets. For special scene data such as remote sensing images and low-light images, can complete data preprocessing processes to ensure the data quality of model training.</li>
+
+        <ul class="facts">
+          <li><b>20</b><span>papers published</span></li>
+          <li><b>5</b><span>ESI highly cited</span></li>
+          <li><b>650+</b><span>citations</span></li>
+          <li><b>6</b><span>patents</span></li>
         </ul>
+      </div>
+
+      <div class="hero-media">
+        <div class="portrait">
+          <img src="assets/img/avatar.jpg" alt="Portrait of Zhigang Yang" width="320" height="320" loading="eager"
+               onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'portrait-fallback',textContent:'ZY'}))">
+        </div>
+        <div class="tagcard">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <p class="tagcard-title">Opening to research &amp; industry roles</p>
+            <p class="tagcard-sub">AI algorithm engineer · 2027 graduate</p>
+          </div>
+        </div>
+      </div>
     </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">01 — About</p>
+        <h2>Remote sensing, in words and pixels</h2>
+      </header>
+
+      <div class="grid-2">
+        <div class="prose">
+          <p>
+            I am a Ph.D. candidate in Computer Science and Technology at the
+            <strong>School of Artificial Intelligence, Optics and Electronics (iOPEN)</strong>,
+            Northwestern Polytechnical University, advised by
+            <a href="#contact">Prof. Qi Wang</a>. Before that I received my M.S. in Data Science
+            and Technology from Taiyuan University of Technology.
+          </p>
+          <p>
+            My research builds models that can <em>read</em> satellite imagery the way an analyst does:
+            naming objects, judging relations, answering questions, and following natural-language
+            instructions to segment specific targets. Along the way I have released datasets for
+            referring remote sensing segmentation, image–text question answering, traffic object
+            segmentation, disaster change detection and road extraction — and shipped several of these
+            models into operational remote-sensing pipelines.
+          </p>
+          <p>
+            我的研究方向是遥感视觉-语言模型：让模型像分析员一样"读懂"卫星图像——描述地物、回答提问、
+            按语言指令分割目标、跨模态检索。近年在 T-MM、T-GRS、T-AES、PR、遥感学报等期刊与会议
+            发表论文 20 篇（第一作者 15 篇），ESI 高被引 5 篇，公开专利 6 项。
+          </p>
+        </div>
+
+        <aside class="panel">
+          <h3>Research interests</h3>
+          <ul class="chips">
+            <li>Vision–Language Models</li>
+            <li>Image Segmentation</li>
+            <li>Cross-Modal Retrieval</li>
+            <li>Low-Light Enhancement</li>
+            <li>Remote Sensing Datasets</li>
+            <li>Multimodal Large Models</li>
+          </ul>
+
+          <h3 class="panel-sub">Honors</h3>
+          <ul class="plain">
+            <li>National Scholarship (China)</li>
+            <li>Research Innovation Special Scholarship</li>
+            <li>First-Class Academic Scholarship ×2</li>
+            <li>Shanxi Provincial Excellent Master's Thesis</li>
+            <li>University-Level Excellent Graduate</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="section alt" id="research">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">02 — Research</p>
+        <h2>Four threads, one goal</h2>
+        <p class="section-sub">Understand a scene, then say it, find it, and repair how it was captured.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 5.5h16v10H4z"/><path d="M8.5 19.5h7M12 15.5v4"/><path d="M7.5 11.5 10 8.6l2.2 2.6 1.8-2 2.5 2.8"/></svg>
+          </div>
+          <h3>Vision–Language Modeling</h3>
+          <p>
+            Dual-encoder and generative architectures for captioning, VQA and change captioning on
+            remote sensing imagery, with causal feature refinement and cross-modal alignment.
+          </p>
+          <p class="card-meta">T-MM · T-GRS · HCNet</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3.5 4.5h17v15h-17z"/><path d="M3.5 9.5h17M9 4.5v15"/></svg>
+          </div>
+          <h3>Image Segmentation</h3>
+          <p>
+            Referring and semantic segmentation of roads, traffic objects and small infrared targets,
+            built on hierarchical feature aggregation and spatial–frequency learning.
+          </p>
+          <p class="card-meta">C2Net · C2Net++ · RRSIS</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15.2 15.2 5 5"/><path d="M8 10.5h5M10.5 8v5"/></svg>
+          </div>
+          <h3>Cross-Modal Retrieval</h3>
+          <p>
+            Aligning image and text representations so that a sentence can retrieve the right scene —
+            and a scene can be found by description, in either language.
+          </p>
+          <p class="card-meta">Bilingual RS datasets</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3.5 4 7v5.5c0 4.3 3.4 7.4 8 8.5 4.6-1.1 8-4.2 8-8.5V7l-8-3.5Z"/><path d="M9 12.2 11.2 14.5 15.4 10"/></svg>
+          </div>
+          <h3>Low-Light Enhancement</h3>
+          <p>
+            Physics-guided, frequency-aware restoration that keeps colour and edges intact, so that
+            downstream detection and interpretation still work after dark.
+          </p>
+          <p class="card-meta">T-MM (under review)</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section class="section" id="publications">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">03 — Publications</p>
+        <h2>Selected papers</h2>
+        <p class="section-sub">
+          15 first-author papers out of 20 · 5 ESI highly cited · <span class="hl">·</span> marks student first authorship.
+        </p>
+      </header>
+
+      <div class="filters" role="group" aria-label="Filter publications">
+        <button class="chip is-active" data-filter="all" type="button">All</button>
+        <button class="chip" data-filter="first" type="button">First author</button>
+        <button class="chip" data-filter="review" type="button">Under review</button>
+        <button class="chip" data-filter="esi" type="button">ESI highly cited</button>
+      </div>
+
+      <ol class="pubs" id="pub-list">
+        <li class="pub" data-tags="first review">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, H. Yao, L. Tian, S. Liu, W. Ni, J. Wu, Q. Li, Q. Wang.</span>
+            <span class="pub-title">Causal-Aware Feature Refinement with Dual Encoders for Remote Sensing Visual Question Answering.</span>
+            <span class="pub-venue">IEEE Transactions on Multimedia (T-MM)</span>, 2026.
+          </div>
+          <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF A</span><span class="tag">IF 9.7</span></div>
+        </li>
+
+        <li class="pub" data-tags="first esi">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, Q. Li, Y. Yuan, Q. Wang.</span>
+            <span class="pub-title">HCNet: Hierarchical Feature Aggregation and Cross-Modal Feature Alignment for Remote Sensing Image Captioning.</span>
+            <span class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (T-GRS)</span>, vol. 62, Art. no. 5624711, pp. 1–11, 2024.
+          </div>
+          <div class="pub-tags"><span class="tag gold">ESI Highly Cited</span><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
+        </li>
+
+        <li class="pub" data-tags="first">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, W. Zhang, Q. Li, W. Ni, J. Wu, Q. Wang.</span>
+            <span class="pub-title">C2Net: Road Extraction via Context Perception and Cross Spatial-Scale Feature Interaction.</span>
+            <span class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (T-GRS)</span>, vol. 62, Art. no. 5647011, pp. 1–11, 2024.
+          </div>
+          <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
+        </li>
+
+        <li class="pub" data-tags="first">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, H. Yao, L. Tian, X. Zhao, Q. Li, Q. Wang.</span>
+            <span class="pub-title">Intra- and Cross-Scale Feature Interaction Network for Referring Remote Sensing Image Segmentation.</span>
+            <span class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (T-GRS)</span>, 2026.
+          </div>
+          <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
+        </li>
+
+        <li class="pub" data-tags="first">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, H. Yao, J. Wu, L. Tian, W. Ni, Q. Li, Q. Wang.</span>
+            <span class="pub-title">Spatial-Semantic Alignment and Change-aware Network for Remote Sensing Image Change Captioning.</span>
+            <span class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (T-GRS)</span>, 2026.
+          </div>
+          <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
+        </li>
+
+        <li class="pub" data-tags="first esi">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, H. Yao, Q. Li, W. Ni, J. Wu, Q. Wang.</span>
+            <span class="pub-title">Semantic-Spatial Feature Refinement Network for Road Extraction from Remote Sensing Images.</span>
+            <span class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (T-GRS)</span>, 2026.
+          </div>
+          <div class="pub-tags"><span class="tag gold">ESI Highly Cited</span><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
+        </li>
+
+        <li class="pub" data-tags="first esi">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, D. Zhou, Y. Yang, J. Zhang, Z. Chen.</span>
+            <span class="pub-title">Road Extraction From Satellite Imagery by Road Context and Full-Stage Feature.</span>
+            <span class="pub-venue">IEEE Geoscience and Remote Sensing Letters (GRSL)</span>, 2022.
+          </div>
+          <div class="pub-tags"><span class="tag gold">ESI Highly Cited</span><span class="tag">CAS Q2</span><span class="tag">IF 4.8</span></div>
+        </li>
+
+        <li class="pub" data-tags="first">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, D. Zhou, Y. Yang, J. Zhang, Z. Chen.</span>
+            <span class="pub-title">TransRoadNet: A Novel Road Extraction Method for Remote Sensing Images via Combining High-Level Semantic Feature and Context.</span>
+            <span class="pub-venue">IEEE Geoscience and Remote Sensing Letters (GRSL)</span>, 2022.
+          </div>
+          <div class="pub-tags"><span class="tag">CAS Q2</span><span class="tag">CCF C</span><span class="tag">IF 4.8</span></div>
+        </li>
+
+        <li class="pub" data-tags="first">
+          <div class="pub-main">
+            <span class="pub-authors">杨志刚, 姚惠广, 田林茂, 倪维平, 吴俊政, 李强, 王琦.</span>
+            <span class="pub-title">融合建筑语义信息的遥感图像道路提取方法.</span>
+            <span class="pub-venue">遥感学报 (National Remote Sensing Bulletin)</span>, 2026.
+          </div>
+          <div class="pub-tags"><span class="tag">EI</span><span class="tag">中文核心</span></div>
+        </li>
+
+        <li class="pub" data-tags="co">
+          <div class="pub-main">
+            <span class="pub-authors">Q. Wang, <b>Z. Yang</b><span class="hl">·</span>, W. Ni, J. Wu, Q. Li.</span>
+            <span class="pub-title">Semantic-Spatial Collaborative Perception Network for Remote Sensing Image Captioning.</span>
+            <span class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (T-GRS)</span>, vol. 62, Art. no. 5649912, pp. 1–12, 2024.
+          </div>
+          <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">Student first author</span></div>
+        </li>
+
+        <li class="pub" data-tags="co esi">
+          <div class="pub-main">
+            <span class="pub-authors">Q. Li, <b>Z. Yang</b><span class="hl">·</span>, J. Cheng, Q. Wang.</span>
+            <span class="pub-title">Spatial-Frequency Feature Learning for Infrared Small Target Detection.</span>
+            <span class="pub-venue">IEEE Transactions on Aerospace and Electronic Systems (T-AES)</span>, 2026.
+          </div>
+          <div class="pub-tags"><span class="tag gold">ESI Highly Cited</span><span class="tag">CAS Q2</span><span class="tag">Co-first author</span></div>
+        </li>
+
+        <li class="pub" data-tags="first review">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, H. Yao, L. Tian, Q. Li, Q. Wang.</span>
+            <span class="pub-title">A Large-Scale Dataset and a New Method for Remote Sensing Traffic Object Segmentation.</span>
+            <span class="pub-venue">Pattern Recognition (PR)</span>, under review, 2026.
+          </div>
+          <div class="pub-tags"><span class="tag warn">Under review</span><span class="tag">CAS Q1 Top</span><span class="tag">IF 8.8</span></div>
+        </li>
+
+        <li class="pub" data-tags="first review">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, M. Tistarelli, Q. Li, Q. Wang.</span>
+            <span class="pub-title">Physics-Guided and Frequency-Aware Dual-Stream Optimization for Low-Light Image Enhancement.</span>
+            <span class="pub-venue">IEEE Transactions on Multimedia (T-MM)</span>, under review.
+          </div>
+          <div class="pub-tags"><span class="tag warn">Under review</span><span class="tag">CCF A</span></div>
+        </li>
+
+        <li class="pub" data-tags="first review">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, S. Liu, Q. Li, Q. Wang.</span>
+            <span class="pub-title">DisasterRS-LLM: A Remote Sensing Large Model and Large-Scale Dataset for Disaster Change Perception.</span>
+            <span class="pub-venue">IEEE Transactions on Multimedia (T-MM)</span>, under review.
+          </div>
+          <div class="pub-tags"><span class="tag warn">Under review</span><span class="tag">CCF A</span></div>
+        </li>
+
+        <li class="pub" data-tags="first review">
+          <div class="pub-main">
+            <span class="pub-authors"><b>Z. Yang</b>, Z. Qu, S. Liu.</span>
+            <span class="pub-title">Learning to Repair Road Graphs for Path Connectivity.</span>
+            <span class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI)</span>, under review.
+          </div>
+          <div class="pub-tags"><span class="tag warn">Under review</span><span class="tag">CCF A</span></div>
+        </li>
+      </ol>
+
+      <p class="pub-note">
+        Full record on
+        <a href="https://scholar.google.com/citations?hl=en&view_op=search_authors&mauthors=Zhigang+Yang+Northwestern+Polytechnical" target="_blank" rel="noopener">Google Scholar</a>.
+        Superscript <span class="hl">·</span> = student first author.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ PATENTS ============ -->
+  <section class="section alt" id="patents">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">04 — Patents</p>
+        <h2>Six inventions, filed as student first author</h2>
+      </header>
+
+      <ul class="patents">
+        <li>
+          <div class="pat-body">
+            <p class="pat-title">基于上下文信息和多尺度特征融合的遥感图像道路分割方法</p>
+            <p class="pat-meta">陈泽华, <b>杨志刚</b> 等 · CN 202111137802.3</p>
+          </div>
+          <span class="tag ok">已授权</span>
+        </li>
+        <li>
+          <div class="pat-body">
+            <p class="pat-title">一种基于多尺度特征融合的遥感图像路网提取方法</p>
+            <p class="pat-meta">陈泽华, <b>杨志刚</b> 等 · CN 202111137800.4</p>
+          </div>
+          <span class="tag ok">已授权</span>
+        </li>
+        <li>
+          <div class="pat-body">
+            <p class="pat-title">一种基于深度学习的遥感图像道路提取方法</p>
+            <p class="pat-meta">王琦, <b>杨志刚</b> 等 · CN 202410902603.4</p>
+          </div>
+          <span class="tag ok">已授权</span>
+        </li>
+        <li>
+          <div class="pat-body">
+            <p class="pat-title">一种基于稀疏感知与时空推理的遥感图像描述与问答方法</p>
+            <p class="pat-meta">李强, <b>杨志刚</b> 等 · CN 202511470969.X</p>
+          </div>
+          <span class="tag">已公开</span>
+        </li>
+        <li>
+          <div class="pat-body">
+            <p class="pat-title">一种基于深度学习的遥感图像跨模态检索方法</p>
+            <p class="pat-meta">王琦, <b>杨志刚</b> 等 · CN 202510481048.7</p>
+          </div>
+          <span class="tag">已公开</span>
+        </li>
+        <li>
+          <div class="pat-body">
+            <p class="pat-title">一种空间-频率特征协同感知学习的红外小目标提取方法</p>
+            <p class="pat-meta">李强, <b>杨志刚</b> 等 · CN 202510948806.1</p>
+          </div>
+          <span class="tag">已公开</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION & EXPERIENCE ============ -->
+  <section class="section" id="education">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">05 — Background</p>
+        <h2>Education &amp; experience</h2>
+      </header>
+
+      <div class="grid-2 wide-right">
+        <div class="timeline">
+          <article class="tl-item">
+            <p class="tl-date">2023.09 — 2027.06</p>
+            <h3>Ph.D. · Computer Science and Technology</h3>
+            <p class="tl-org">Northwestern Polytechnical University — School of Artificial Intelligence, Optics and Electronics (iOPEN)</p>
+            <p class="tl-note">Advisor: Prof. Qi Wang · Double First-Class university, A+ discipline</p>
+          </article>
+
+          <article class="tl-item">
+            <p class="tl-date">2020.09 — 2023.06</p>
+            <h3>M.S. · Data Science and Technology</h3>
+            <p class="tl-org">Taiyuan University of Technology — College of Computer Science and Technology (Big Data)</p>
+            <p class="tl-note">Shanxi Provincial Excellent Master's Thesis</p>
+          </article>
+
+          <article class="tl-item">
+            <p class="tl-date">2024.01 — 2025.12</p>
+            <h3>AI Algorithm Engineer · Research Intern</h3>
+            <p class="tl-org">Remote Sensing Department, Nuclear Technology Research Institute</p>
+            <p class="tl-note">Remote sensing vision–language systems: captioning, VQA, road extraction, deployment.</p>
+          </article>
+
+          <article class="tl-item">
+            <p class="tl-date">2021.06 — 2023.01</p>
+            <h3>AI Engineer</h3>
+            <p class="tl-org">Shanxi Transportation Research Institute — Terminal Department</p>
+            <p class="tl-note">Road network extraction and connectivity from satellite imagery.</p>
+          </article>
+        </div>
+
+        <div class="stack">
+          <article class="panel">
+            <h3>Selected projects</h3>
+            <div class="mini">
+              <p class="mini-title">Multimodal captioning for satellite imagery</p>
+              <p>Built remote sensing image–text datasets and adapted BLIP-2 / Qwen-VL / InternVL to
+                 dense, professional scenes; fixed target omission and semantic drift in captions.</p>
+            </div>
+            <div class="mini">
+              <p class="mini-title">Spaceborne road-map platform</p>
+              <p>SAM + Qwen based pipeline: road masks, intersection detection, breakpoint repair and
+                 graph connectivity over very large images.</p>
+            </div>
+            <div class="mini">
+              <p class="mini-title">Low-light image enhancement</p>
+              <p>Physics-guided dual-stream network for night-time imagery, keeping colour, edges and
+                 downstream detection usable.</p>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>Toolbox</h3>
+            <ul class="chips">
+              <li>PyTorch</li><li>Python</li><li>OpenCV</li><li>Transformers</li>
+              <li>Linux</li><li>Git</li><li>LaTeX</li><li>CUDA</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section alt" id="contact">
+    <div class="wrap contact-wrap">
+      <div>
+        <p class="kicker">06 — Contact</p>
+        <h2>Let's work on remote sensing together</h2>
+        <p class="section-sub">
+          I am happy to collaborate on vision–language models, remote sensing benchmarks and
+          applied perception for Earth observation.
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <dl>
+          <div><dt>Email</dt><dd><a href="mailto:zgyang@mail.nwpu.edu.cn">zgyang@mail.nwpu.edu.cn</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/CVer-Yang" target="_blank" rel="noopener">github.com/CVer-Yang</a></dd></div>
+          <div><dt>Scholar</dt><dd><a href="https://scholar.google.com/citations?hl=en&view_op=search_authors&mauthors=Zhigang+Yang+Northwestern+Polytechnical" target="_blank" rel="noopener">Google Scholar profile</a></dd></div>
+          <div><dt>Address</dt><dd>127 West Youyi Road, Beilin District, Xi'an 710072, Shaanxi, China</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Zhigang Yang · 杨志刚</p>
+    <p class="footer-sub">Hand-written HTML, CSS and JavaScript — no frameworks, no trackers.</p>
+    <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
