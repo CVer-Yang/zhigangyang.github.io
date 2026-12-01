@@ -8,14 +8,17 @@ Hand-written HTML, CSS and JavaScript. No build step, no frameworks, no webfonts
 ## Structure
 
 ```
-index.html              all content lives here (single page, anchored sections)
-assets/css/style.css    design tokens (light + dark), layout, print styles
-assets/js/main.js       theme toggle, scroll progress, scroll-spy, publication filter
-assets/img/avatar.jpg   portrait (replace with your own photo)
+index.html              all content, single page with anchored sections
+assets/css/style.css    design tokens (light + dark), layout, motion, print styles
+assets/js/main.js       theme toggle, scroll progress, scroll-spy, headline rotator,
+                        count-up statistics, reveal animations, photo tilt, card spotlight,
+                        publication filters
+assets/img/portrait.jpg portrait photo, 3:4 (replace with your own)
+assets/img/social.jpg   square crop used for social previews (og:image)
 .nojekyll               tells GitHub Pages to serve files as-is
 ```
 
-## Publish (already done)
+## Publish
 
 GitHub Pages serves this repo from the `main` branch, root folder:
 
@@ -29,24 +32,27 @@ Everything is in `index.html`, in reading order:
 
 | Section | What to edit |
 | --- | --- |
-| Hero | `<h1>`, `.lede`, `.facts` (paper / citation counts), buttons |
+| Hero | `h1`, `.lede`, `.facts` (paper / citation counts), buttons, photo + nameplate |
 | About | `.prose` paragraphs, `.chips` research interests, honors list |
-| Research | four `.card` blocks |
-| Publications | one `<li class="pub">` per paper; `data-tags` controls the filter chips |
+| Research | the four `.card` blocks |
+| Publications | one `<li class="pub">` per paper; `data-tags` drives the filter chips |
 | Patents | `<li>` items inside `.patents` |
-| Education | `.tl-item` timeline entries |
+| Background | `.tl-item` timeline entries, project and toolbox panels |
 | Contact | `.contact-card` list |
 
 Publication filters are driven by `data-tags`: `first` (first author), `review` (under review),
-`esi` (ESI highly cited), `co` (co-author). A paper can carry several tags.
+`esi` (ESI highly cited), `co` (co-author). A paper can carry several tags. The numbers inside
+the filter chips are written by hand — update them when you add or remove a paper.
 
 ## Things worth personalising
 
 - **Google Scholar link** — currently points to an author search. Replace both occurrences
-  (`hero` button and the publication footer) with your profile URL once it exists.
-- **Avatar** — drop a square photo at `assets/img/avatar.jpg` (400×400 or larger).
-- **CV** — add `assets/cv.pdf` if you want a "CV" button; then add the link next to the hero buttons.
-- **Statistics** — update the four numbers in `.facts` and the sentence under "Selected papers".
+  (hero button and the publication footer) with your profile URL.
+- **Portrait** — replace `assets/img/portrait.jpg` with a 3:4 photo (600×800 or larger) and
+  `assets/img/social.jpg` with a square 400×400 crop.
+- **CV** — drop `assets/cv.pdf` and add a "CV" button next to `Email` / `GitHub` / `Scholar`.
+- **Statistics** — update the four `data-count` values in `.facts` and the sentence under
+  "Selected papers".
 
 ## Preview locally
 
@@ -59,6 +65,7 @@ python -m http.server 8000
 ## Notes
 
 - Dark mode follows the OS preference and remembers the user's choice in `localStorage`.
-- The page respects `prefers-reduced-motion` and is print-friendly (Ctrl/⌘ + P → clean CV page).
-- Content is bilingual where it matters: English for the narrative, Chinese for names,
-  affiliations and publication details.
+- All motion (aurora background, ring, photo tilt, counters, reveal) is disabled automatically
+  under `prefers-reduced-motion`.
+- The page is print-friendly (Ctrl/⌘ + P gives a clean CV-like sheet).
+- Zero external requests: fonts are system stacks, icons are inline SVG, no analytics.

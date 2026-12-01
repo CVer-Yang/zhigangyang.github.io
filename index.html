@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zhigang Yang (杨志刚) — Ph.D. Candidate, Northwestern Polytechnical University</title>
-<meta name="description" content="Zhigang Yang is a Ph.D. candidate at Northwestern Polytechnical University working on remote sensing vision-language models, image segmentation, cross-modal retrieval and low-light image enhancement.">
+<meta name="description" content="Zhigang Yang is a Ph.D. candidate at Northwestern Polytechnical University working on remote sensing vision-language models, image captioning, segmentation, cross-modal retrieval and low-light enhancement.">
 <meta name="author" content="Zhigang Yang">
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#0b1220">
 <link rel="canonical" href="https://cver-yang.github.io/zhigangyang.github.io/">
 
-<!-- Open Graph -->
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Zhigang Yang (杨志刚) — Ph.D. Candidate, NPU">
-<meta property="og:description" content="Remote sensing vision-language models, segmentation, cross-modal retrieval, low-light enhancement.">
+<meta property="og:description" content="Remote sensing vision-language models · captioning · segmentation · cross-modal retrieval.">
 <meta property="og:url" content="https://cver-yang.github.io/zhigangyang.github.io/">
-<meta property="og:image" content="assets/img/avatar.jpg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="assets/img/portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d63'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3EZY%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230e4a7b'/%3E%3Cstop offset='1' stop-color='%232c6f63'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='29' fill='%23fff' text-anchor='middle'%3EZY%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/img/portrait.jpg">
 <link rel="stylesheet" href="assets/css/style.css">
 
 <script type="application/ld+json">
@@ -34,6 +34,7 @@
   },
   "email": "zgyang@mail.nwpu.edu.cn",
   "url": "https://cver-yang.github.io/zhigangyang.github.io/",
+  "image": "https://cver-yang.github.io/zhigangyang.github.io/assets/img/portrait.jpg",
   "knowsAbout": ["Remote Sensing", "Vision-Language Models", "Image Segmentation", "Cross-Modal Retrieval", "Low-Light Image Enhancement"],
   "sameAs": ["https://github.com/CVer-Yang"]
 }
@@ -42,9 +43,17 @@
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
+<!-- ambient background -->
+<div class="bg" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <span class="orb orb-a"></span>
+  <span class="orb orb-b"></span>
+  <span class="orb orb-c"></span>
+</div>
+
 <header class="site-header" id="top">
   <div class="wrap header-inner">
-    <a class="brand" href="#top">
+    <a class="brand" href="#top" aria-label="Back to top">
       <span class="brand-mark">ZY</span>
       <span class="brand-text">Zhigang Yang<span class="brand-sub">杨志刚</span></span>
     </a>
@@ -52,16 +61,16 @@
     <nav class="nav" id="nav" aria-label="Section navigation">
       <a href="#about">About</a>
       <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
+      <a href="#publications">Papers</a>
       <a href="#patents">Patents</a>
-      <a href="#education">Education</a>
+      <a href="#education">CV</a>
       <a href="#contact">Contact</a>
     </nav>
 
     <div class="header-actions">
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
-        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.3 5.3l1.9 1.9M16.8 16.8l1.9 1.9M18.7 5.3l-1.9 1.9M7.2 16.8l-1.9 1.9"/></svg>
-        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.7v2.5M12 18.8v2.5M2.7 12h2.5M18.8 12h2.5M5.4 5.4l1.8 1.8M16.8 16.8l1.8 1.8M18.6 5.4l-1.8 1.8M7.2 16.8l-1.8 1.8"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z"/></svg>
       </button>
       <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -73,17 +82,31 @@
 
 <main id="main">
 
-  <!-- ============ HERO ============ -->
+  <!-- ================= HERO ================= -->
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow">Ph.D. Candidate · Computer Science &amp; Technology</p>
-        <h1>Zhigang&nbsp;Yang <span class="cn">杨志刚</span></h1>
-        <p class="lede">
-          I work on <strong>vision-language models for remote sensing</strong> — teaching satellites to
-          describe, answer, segment and retrieve. My research spans image captioning, visual question
-          answering, referring segmentation, change detection and low-light enhancement.
+        <p class="pill">
+          <span class="pill-dot" aria-hidden="true"></span>
+          Ph.D. Candidate · 2027 · Open to research &amp; industry
         </p>
+
+        <h1>
+          <span class="line">Zhigang Yang</span>
+          <span class="line cn">杨志刚</span>
+        </h1>
+
+        <p class="rotator" aria-live="polite">
+          <span class="rotator-label">I build</span>
+          <span class="rotator-word" id="rotator">remote sensing vision–language models</span><span class="caret" aria-hidden="true"></span>
+        </p>
+
+        <p class="lede">
+          Teaching satellites to <em>describe</em>, <em>answer</em>, <em>segment</em> and
+          <em>retrieve</em> — image captioning, visual question answering, referring
+          segmentation, change detection and low-light enhancement.
+        </p>
+
         <p class="affil">
           School of Artificial Intelligence, Optics and Electronics (iOPEN)<br>
           Northwestern Polytechnical University · Xi'an, China
@@ -92,7 +115,7 @@
         <div class="cta-row">
           <a class="btn btn-primary" href="mailto:zgyang@mail.nwpu.edu.cn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.6 8.4 6 8.4-6"/></svg>
-            Email me
+            Email
           </a>
           <a class="btn" href="https://github.com/CVer-Yang" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-3 18.3c.5.1.6-.2.6-.5v-1.7c-2.6.6-3.1-1.2-3.1-1.2-.4-1-1-1.3-1-1.3-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.4-2.1-.2-4.3-1-4.3-4.6 0-1 .4-1.9 1-2.5-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.6 1a9 9 0 0 1 4.7 0c1.8-1.3 2.6-1 2.6-1 .5 1.3.2 2.3.1 2.6.6.6 1 1.5 1 2.5 0 3.6-2.2 4.4-4.3 4.6.3.3.6.9.6 1.8v2.6c0 .3.2.6.6.5A9.4 9.4 0 0 0 12 2.6Z"/></svg>
@@ -100,40 +123,63 @@
           </a>
           <a class="btn" href="https://scholar.google.com/citations?hl=en&view_op=search_authors&mauthors=Zhigang+Yang+Northwestern+Polytechnical" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.8 9.2 12 15.4l10.2-6.2L12 3Z"/><path d="M5.4 12.4v4.2c0 1.7 3 3.1 6.6 3.1s6.6-1.4 6.6-3.1v-4.2"/></svg>
-            Google Scholar
+            Scholar
           </a>
         </div>
 
         <ul class="facts">
-          <li><b>20</b><span>papers published</span></li>
-          <li><b>5</b><span>ESI highly cited</span></li>
-          <li><b>650+</b><span>citations</span></li>
-          <li><b>6</b><span>patents</span></li>
+          <li><b data-count="20" data-suffix="">20</b><span>papers</span></li>
+          <li><b data-count="5">5</b><span>ESI highly cited</span></li>
+          <li><b data-count="650" data-suffix="+">650+</b><span>citations</span></li>
+          <li><b data-count="6">6</b><span>patents</span></li>
         </ul>
       </div>
 
       <div class="hero-media">
-        <div class="portrait">
-          <img src="assets/img/avatar.jpg" alt="Portrait of Zhigang Yang" width="320" height="320" loading="eager"
-               onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'portrait-fallback',textContent:'ZY'}))">
-        </div>
-        <div class="tagcard">
-          <span class="dot" aria-hidden="true"></span>
-          <div>
-            <p class="tagcard-title">Opening to research &amp; industry roles</p>
-            <p class="tagcard-sub">AI algorithm engineer · 2027 graduate</p>
-          </div>
+        <div class="photo-wrap" id="photo">
+          <span class="photo-glow" aria-hidden="true"></span>
+          <figure class="photo-card">
+            <span class="photo-ring" aria-hidden="true"></span>
+            <img src="assets/img/portrait.jpg" alt="Portrait of Zhigang Yang" width="600" height="800" fetchpriority="high">
+          </figure>
+
+          <figcaption class="nameplate">
+            <span class="nameplate-name">Zhigang Yang</span>
+            <span class="nameplate-role">Ph.D. Candidate · iOPEN, NWPU</span>
+          </figcaption>
+
+          <ul class="photo-badges">
+            <li><span aria-hidden="true">🏆</span> ESI ×5</li>
+            <li><span aria-hidden="true">📄</span> T-MM 2026</li>
+            <li><span aria-hidden="true">🧭</span> RS-VLM</li>
+          </ul>
         </div>
       </div>
     </div>
+
+    <div class="scroll-cue" aria-hidden="true"><span></span>scroll</div>
   </section>
 
-  <!-- ============ ABOUT ============ -->
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>T-MM</span><span>·</span><span>T-GRS</span><span>·</span><span>T-AES</span><span>·</span>
+      <span>Pattern Recognition</span><span>·</span><span>AAAI</span><span>·</span><span>遥感学报</span><span>·</span>
+      <span>GRSL</span><span>·</span><span>Captioning</span><span>·</span><span>VQA</span><span>·</span>
+      <span>Referring Segmentation</span><span>·</span><span>Change Detection</span><span>·</span>
+      <span>T-MM</span><span>·</span><span>T-GRS</span><span>·</span><span>T-AES</span><span>·</span>
+      <span>Pattern Recognition</span><span>·</span><span>AAAI</span><span>·</span><span>遥感学报</span><span>·</span>
+      <span>GRSL</span><span>·</span><span>Captioning</span><span>·</span><span>VQA</span><span>·</span>
+      <span>Referring Segmentation</span><span>·</span><span>Change Detection</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
   <section class="section" id="about">
     <div class="wrap">
       <header class="section-head">
         <p class="kicker">01 — About</p>
-        <h2>Remote sensing, in words and pixels</h2>
+        <h2>Remote sensing, <span class="grad">in words and pixels</span></h2>
       </header>
 
       <div class="grid-2">
@@ -141,22 +187,21 @@
           <p>
             I am a Ph.D. candidate in Computer Science and Technology at the
             <strong>School of Artificial Intelligence, Optics and Electronics (iOPEN)</strong>,
-            Northwestern Polytechnical University, advised by
-            <a href="#contact">Prof. Qi Wang</a>. Before that I received my M.S. in Data Science
-            and Technology from Taiyuan University of Technology.
+            Northwestern Polytechnical University, advised by Prof. Qi Wang. Before that I received
+            my M.S. in Data Science and Technology from Taiyuan University of Technology.
           </p>
           <p>
-            My research builds models that can <em>read</em> satellite imagery the way an analyst does:
-            naming objects, judging relations, answering questions, and following natural-language
-            instructions to segment specific targets. Along the way I have released datasets for
-            referring remote sensing segmentation, image–text question answering, traffic object
-            segmentation, disaster change detection and road extraction — and shipped several of these
-            models into operational remote-sensing pipelines.
+            My research builds models that can <em>read</em> satellite imagery the way an analyst
+            does: naming objects, judging relations, answering questions, and following
+            natural-language instructions to segment specific targets. Along the way I have released
+            datasets for referring remote sensing segmentation, image–text question answering,
+            traffic object segmentation, disaster change detection and road extraction — and shipped
+            several of these models into operational remote-sensing pipelines.
           </p>
-          <p>
+          <p class="zh">
             我的研究方向是遥感视觉-语言模型：让模型像分析员一样"读懂"卫星图像——描述地物、回答提问、
-            按语言指令分割目标、跨模态检索。近年在 T-MM、T-GRS、T-AES、PR、遥感学报等期刊与会议
-            发表论文 20 篇（第一作者 15 篇），ESI 高被引 5 篇，公开专利 6 项。
+            按语言指令分割目标、跨模态检索。近年在 T-MM、T-GRS、T-AES、PR、遥感学报等期刊与会议发表
+            论文 20 篇（第一作者 15 篇），ESI 高被引 5 篇，公开专利 6 项。
           </p>
         </div>
 
@@ -184,17 +229,17 @@
     </div>
   </section>
 
-  <!-- ============ RESEARCH ============ -->
+  <!-- ================= RESEARCH ================= -->
   <section class="section alt" id="research">
     <div class="wrap">
       <header class="section-head">
         <p class="kicker">02 — Research</p>
-        <h2>Four threads, one goal</h2>
+        <h2>Four threads, <span class="grad">one goal</span></h2>
         <p class="section-sub">Understand a scene, then say it, find it, and repair how it was captured.</p>
       </header>
 
       <div class="cards">
-        <article class="card">
+        <article class="card spotlight">
           <div class="card-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M4 5.5h16v10H4z"/><path d="M8.5 19.5h7M12 15.5v4"/><path d="M7.5 11.5 10 8.6l2.2 2.6 1.8-2 2.5 2.8"/></svg>
           </div>
@@ -206,7 +251,7 @@
           <p class="card-meta">T-MM · T-GRS · HCNet</p>
         </article>
 
-        <article class="card">
+        <article class="card spotlight">
           <div class="card-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M3.5 4.5h17v15h-17z"/><path d="M3.5 9.5h17M9 4.5v15"/></svg>
           </div>
@@ -215,10 +260,10 @@
             Referring and semantic segmentation of roads, traffic objects and small infrared targets,
             built on hierarchical feature aggregation and spatial–frequency learning.
           </p>
-          <p class="card-meta">C2Net · C2Net++ · RRSIS</p>
+          <p class="card-meta">C2Net · RRSIS · Infrared</p>
         </article>
 
-        <article class="card">
+        <article class="card spotlight">
           <div class="card-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15.2 15.2 5 5"/><path d="M8 10.5h5M10.5 8v5"/></svg>
           </div>
@@ -230,7 +275,7 @@
           <p class="card-meta">Bilingual RS datasets</p>
         </article>
 
-        <article class="card">
+        <article class="card spotlight">
           <div class="card-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M12 3.5 4 7v5.5c0 4.3 3.4 7.4 8 8.5 4.6-1.1 8-4.2 8-8.5V7l-8-3.5Z"/><path d="M9 12.2 11.2 14.5 15.4 10"/></svg>
           </div>
@@ -245,26 +290,27 @@
     </div>
   </section>
 
-  <!-- ============ PUBLICATIONS ============ -->
+  <!-- ================= PUBLICATIONS ================= -->
   <section class="section" id="publications">
     <div class="wrap">
       <header class="section-head">
         <p class="kicker">03 — Publications</p>
         <h2>Selected papers</h2>
         <p class="section-sub">
-          15 first-author papers out of 20 · 5 ESI highly cited · <span class="hl">·</span> marks student first authorship.
+          15 selected papers from a record of 20 · 5 ESI highly cited ·
+          <span class="hl">·</span> marks student first authorship.
         </p>
       </header>
 
       <div class="filters" role="group" aria-label="Filter publications">
-        <button class="chip is-active" data-filter="all" type="button">All</button>
-        <button class="chip" data-filter="first" type="button">First author</button>
-        <button class="chip" data-filter="review" type="button">Under review</button>
-        <button class="chip" data-filter="esi" type="button">ESI highly cited</button>
+        <button class="chip is-active" data-filter="all" type="button">All <i>15</i></button>
+        <button class="chip" data-filter="first" type="button">First author <i>13</i></button>
+        <button class="chip" data-filter="review" type="button">Under review <i>4</i></button>
+        <button class="chip" data-filter="esi" type="button">ESI highly cited <i>4</i></button>
       </div>
 
       <ol class="pubs" id="pub-list">
-        <li class="pub" data-tags="first review">
+        <li class="pub spotlight" data-tags="first">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, H. Yao, L. Tian, S. Liu, W. Ni, J. Wu, Q. Li, Q. Wang.</span>
             <span class="pub-title">Causal-Aware Feature Refinement with Dual Encoders for Remote Sensing Visual Question Answering.</span>
@@ -273,7 +319,7 @@
           <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF A</span><span class="tag">IF 9.7</span></div>
         </li>
 
-        <li class="pub" data-tags="first esi">
+        <li class="pub spotlight" data-tags="first esi">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, Q. Li, Y. Yuan, Q. Wang.</span>
             <span class="pub-title">HCNet: Hierarchical Feature Aggregation and Cross-Modal Feature Alignment for Remote Sensing Image Captioning.</span>
@@ -282,7 +328,7 @@
           <div class="pub-tags"><span class="tag gold">ESI Highly Cited</span><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
         </li>
 
-        <li class="pub" data-tags="first">
+        <li class="pub spotlight" data-tags="first">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, W. Zhang, Q. Li, W. Ni, J. Wu, Q. Wang.</span>
             <span class="pub-title">C2Net: Road Extraction via Context Perception and Cross Spatial-Scale Feature Interaction.</span>
@@ -291,7 +337,7 @@
           <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
         </li>
 
-        <li class="pub" data-tags="first">
+        <li class="pub spotlight" data-tags="first">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, H. Yao, L. Tian, X. Zhao, Q. Li, Q. Wang.</span>
             <span class="pub-title">Intra- and Cross-Scale Feature Interaction Network for Referring Remote Sensing Image Segmentation.</span>
@@ -300,7 +346,7 @@
           <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
         </li>
 
-        <li class="pub" data-tags="first">
+        <li class="pub spotlight" data-tags="first">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, H. Yao, J. Wu, L. Tian, W. Ni, Q. Li, Q. Wang.</span>
             <span class="pub-title">Spatial-Semantic Alignment and Change-aware Network for Remote Sensing Image Change Captioning.</span>
@@ -309,7 +355,7 @@
           <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
         </li>
 
-        <li class="pub" data-tags="first esi">
+        <li class="pub spotlight" data-tags="first esi">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, H. Yao, Q. Li, W. Ni, J. Wu, Q. Wang.</span>
             <span class="pub-title">Semantic-Spatial Feature Refinement Network for Road Extraction from Remote Sensing Images.</span>
@@ -318,7 +364,7 @@
           <div class="pub-tags"><span class="tag gold">ESI Highly Cited</span><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">IF 8.6</span></div>
         </li>
 
-        <li class="pub" data-tags="first esi">
+        <li class="pub spotlight" data-tags="first esi">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, D. Zhou, Y. Yang, J. Zhang, Z. Chen.</span>
             <span class="pub-title">Road Extraction From Satellite Imagery by Road Context and Full-Stage Feature.</span>
@@ -327,7 +373,7 @@
           <div class="pub-tags"><span class="tag gold">ESI Highly Cited</span><span class="tag">CAS Q2</span><span class="tag">IF 4.8</span></div>
         </li>
 
-        <li class="pub" data-tags="first">
+        <li class="pub spotlight" data-tags="first">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, D. Zhou, Y. Yang, J. Zhang, Z. Chen.</span>
             <span class="pub-title">TransRoadNet: A Novel Road Extraction Method for Remote Sensing Images via Combining High-Level Semantic Feature and Context.</span>
@@ -336,7 +382,7 @@
           <div class="pub-tags"><span class="tag">CAS Q2</span><span class="tag">CCF C</span><span class="tag">IF 4.8</span></div>
         </li>
 
-        <li class="pub" data-tags="first">
+        <li class="pub spotlight" data-tags="first">
           <div class="pub-main">
             <span class="pub-authors">杨志刚, 姚惠广, 田林茂, 倪维平, 吴俊政, 李强, 王琦.</span>
             <span class="pub-title">融合建筑语义信息的遥感图像道路提取方法.</span>
@@ -345,7 +391,7 @@
           <div class="pub-tags"><span class="tag">EI</span><span class="tag">中文核心</span></div>
         </li>
 
-        <li class="pub" data-tags="co">
+        <li class="pub spotlight" data-tags="co">
           <div class="pub-main">
             <span class="pub-authors">Q. Wang, <b>Z. Yang</b><span class="hl">·</span>, W. Ni, J. Wu, Q. Li.</span>
             <span class="pub-title">Semantic-Spatial Collaborative Perception Network for Remote Sensing Image Captioning.</span>
@@ -354,7 +400,7 @@
           <div class="pub-tags"><span class="tag">CAS Q1 Top</span><span class="tag">CCF B</span><span class="tag">Student first author</span></div>
         </li>
 
-        <li class="pub" data-tags="co esi">
+        <li class="pub spotlight" data-tags="co esi">
           <div class="pub-main">
             <span class="pub-authors">Q. Li, <b>Z. Yang</b><span class="hl">·</span>, J. Cheng, Q. Wang.</span>
             <span class="pub-title">Spatial-Frequency Feature Learning for Infrared Small Target Detection.</span>
@@ -363,7 +409,7 @@
           <div class="pub-tags"><span class="tag gold">ESI Highly Cited</span><span class="tag">CAS Q2</span><span class="tag">Co-first author</span></div>
         </li>
 
-        <li class="pub" data-tags="first review">
+        <li class="pub spotlight" data-tags="first review">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, H. Yao, L. Tian, Q. Li, Q. Wang.</span>
             <span class="pub-title">A Large-Scale Dataset and a New Method for Remote Sensing Traffic Object Segmentation.</span>
@@ -372,7 +418,7 @@
           <div class="pub-tags"><span class="tag warn">Under review</span><span class="tag">CAS Q1 Top</span><span class="tag">IF 8.8</span></div>
         </li>
 
-        <li class="pub" data-tags="first review">
+        <li class="pub spotlight" data-tags="first review">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, M. Tistarelli, Q. Li, Q. Wang.</span>
             <span class="pub-title">Physics-Guided and Frequency-Aware Dual-Stream Optimization for Low-Light Image Enhancement.</span>
@@ -381,7 +427,7 @@
           <div class="pub-tags"><span class="tag warn">Under review</span><span class="tag">CCF A</span></div>
         </li>
 
-        <li class="pub" data-tags="first review">
+        <li class="pub spotlight" data-tags="first review">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, S. Liu, Q. Li, Q. Wang.</span>
             <span class="pub-title">DisasterRS-LLM: A Remote Sensing Large Model and Large-Scale Dataset for Disaster Change Perception.</span>
@@ -390,7 +436,7 @@
           <div class="pub-tags"><span class="tag warn">Under review</span><span class="tag">CCF A</span></div>
         </li>
 
-        <li class="pub" data-tags="first review">
+        <li class="pub spotlight" data-tags="first review">
           <div class="pub-main">
             <span class="pub-authors"><b>Z. Yang</b>, Z. Qu, S. Liu.</span>
             <span class="pub-title">Learning to Repair Road Graphs for Path Connectivity.</span>
@@ -403,56 +449,55 @@
       <p class="pub-note">
         Full record on
         <a href="https://scholar.google.com/citations?hl=en&view_op=search_authors&mauthors=Zhigang+Yang+Northwestern+Polytechnical" target="_blank" rel="noopener">Google Scholar</a>.
-        Superscript <span class="hl">·</span> = student first author.
       </p>
     </div>
   </section>
 
-  <!-- ============ PATENTS ============ -->
+  <!-- ================= PATENTS ================= -->
   <section class="section alt" id="patents">
     <div class="wrap">
       <header class="section-head">
         <p class="kicker">04 — Patents</p>
-        <h2>Six inventions, filed as student first author</h2>
+        <h2>Six inventions, <span class="grad">student first author</span></h2>
       </header>
 
       <ul class="patents">
-        <li>
+        <li class="spotlight">
           <div class="pat-body">
             <p class="pat-title">基于上下文信息和多尺度特征融合的遥感图像道路分割方法</p>
             <p class="pat-meta">陈泽华, <b>杨志刚</b> 等 · CN 202111137802.3</p>
           </div>
           <span class="tag ok">已授权</span>
         </li>
-        <li>
+        <li class="spotlight">
           <div class="pat-body">
             <p class="pat-title">一种基于多尺度特征融合的遥感图像路网提取方法</p>
             <p class="pat-meta">陈泽华, <b>杨志刚</b> 等 · CN 202111137800.4</p>
           </div>
           <span class="tag ok">已授权</span>
         </li>
-        <li>
+        <li class="spotlight">
           <div class="pat-body">
             <p class="pat-title">一种基于深度学习的遥感图像道路提取方法</p>
             <p class="pat-meta">王琦, <b>杨志刚</b> 等 · CN 202410902603.4</p>
           </div>
           <span class="tag ok">已授权</span>
         </li>
-        <li>
+        <li class="spotlight">
           <div class="pat-body">
             <p class="pat-title">一种基于稀疏感知与时空推理的遥感图像描述与问答方法</p>
             <p class="pat-meta">李强, <b>杨志刚</b> 等 · CN 202511470969.X</p>
           </div>
           <span class="tag">已公开</span>
         </li>
-        <li>
+        <li class="spotlight">
           <div class="pat-body">
             <p class="pat-title">一种基于深度学习的遥感图像跨模态检索方法</p>
             <p class="pat-meta">王琦, <b>杨志刚</b> 等 · CN 202510481048.7</p>
           </div>
           <span class="tag">已公开</span>
         </li>
-        <li>
+        <li class="spotlight">
           <div class="pat-body">
             <p class="pat-title">一种空间-频率特征协同感知学习的红外小目标提取方法</p>
             <p class="pat-meta">李强, <b>杨志刚</b> 等 · CN 202510948806.1</p>
@@ -463,7 +508,7 @@
     </div>
   </section>
 
-  <!-- ============ EDUCATION & EXPERIENCE ============ -->
+  <!-- ================= BACKGROUND ================= -->
   <section class="section" id="education">
     <div class="wrap">
       <header class="section-head">
@@ -534,12 +579,12 @@
     </div>
   </section>
 
-  <!-- ============ CONTACT ============ -->
+  <!-- ================= CONTACT ================= -->
   <section class="section alt" id="contact">
     <div class="wrap contact-wrap">
       <div>
         <p class="kicker">06 — Contact</p>
-        <h2>Let's work on remote sensing together</h2>
+        <h2>Let's work on <span class="grad">remote sensing</span> together</h2>
         <p class="section-sub">
           I am happy to collaborate on vision–language models, remote sensing benchmarks and
           applied perception for Earth observation.
